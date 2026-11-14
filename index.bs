@@ -1563,7 +1563,7 @@ When the <a>media session action</a> is {{MediaSessionAction/seekto}}:
   </li>
 </ul>
 
-The <dfn dict-member for="MediaSessionActionCaptureDetails">isActivating</dfn>
+The <dfn dict-member for="MediaSessionActionDetails">isActivating</dfn>
 <a>dictionary member</a> will be <code>false</code> if the user agent is about
 to [=pausing all input sources|pause all input sources=] related to the capture
 [=media session action|action=] and <code>true</code> otherwise. This
